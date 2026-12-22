@@ -131,7 +131,7 @@ export default function Home() {
         title="Get In Touch"
         subtitle="Ready to transform your business? Let's start a conversation."
         contactInfo={{
-          email: "contact@leistly.com",
+          email: "admin@leistly.com",
           phone: "+1-416-879-1731",
           address: "Burlington, Ontario",
         }}
